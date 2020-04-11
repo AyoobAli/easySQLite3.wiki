@@ -46,8 +46,8 @@ if ( $db->isConnected() === false ) {
 
 ### Related Functions
 
-- [easySQLite3](easySQLite3.md) - Opens an SQLite3 database, or create new database.
-- [connect](connect.md) - Connect to an existing database, or create new database.
-- [isConnected](isConnected.md) - Check if a Database is connected.
+- [easySQLite3](easySQLite3) - Opens an SQLite3 database, or create new database.
+- [connect](connect) - Connect to an existing database, or create new database.
+- [isConnected](isConnected) - Check if a Database is connected.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

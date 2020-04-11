@@ -54,9 +54,9 @@ var_dump( $db->showRecords( "MyTable" ) );
 
 ### Related Functions
 
-- [getTable](getTable.md) - Get the default Table name that was set using `setTable()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [getTable](getTable) - Get the default Table name that was set using `setTable()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

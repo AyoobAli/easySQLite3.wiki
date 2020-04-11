@@ -49,10 +49,10 @@ The above code will show data sorted by the column `timestamp` in a descending o
 
 ### Related Functions
 
-- [getOrder](getOrder.md) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
-- [clearOrder](clearOrder.md) - Clear the records order that was set using `setOrder()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [getOrder](getOrder) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
+- [clearOrder](clearOrder) - Clear the records order that was set using `setOrder()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

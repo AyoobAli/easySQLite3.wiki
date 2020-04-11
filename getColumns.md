@@ -54,8 +54,8 @@ As you can see in the above example, calling the function `clearColumns()` will 
 
 ### Related Functions
 
-- [setColumns](setColumns.md) - Set columns structure to create a table.
-- [clearColumns](clearColumns.md) - Clears the temporary columns structure that was created using `setColumns()` function.
-- [createTable](createTable.md) - Creating a new table in a database.
+- [setColumns](setColumns) - Set columns structure to create a table.
+- [clearColumns](clearColumns) - Clears the temporary columns structure that was created using `setColumns()` function.
+- [createTable](createTable) - Creating a new table in a database.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

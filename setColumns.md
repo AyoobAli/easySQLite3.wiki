@@ -70,9 +70,9 @@ if ( $db->createTable() ) {
 
 ### Related Functions
 
-- [getColumns](getColumns.md) - Get columns structure that was created using `setColumns()` function.
-- [clearColumns](clearColumns.md) - Clears the temporary columns structure that was created using `setColumns()` function.
-- [createTable](createTable.md) - Creating a new table in a database.
-- [setTable](setTable.md) - Set the default Table name to work with.
+- [getColumns](getColumns) - Get columns structure that was created using `setColumns()` function.
+- [clearColumns](clearColumns) - Clears the temporary columns structure that was created using `setColumns()` function.
+- [createTable](createTable) - Creating a new table in a database.
+- [setTable](setTable) - Set the default Table name to work with.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

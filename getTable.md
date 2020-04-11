@@ -46,9 +46,9 @@ MyTable
 
 ### Related Functions
 
-- [setTable](setTable.md) - Set the default Table name to work with.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [setTable](setTable) - Set the default Table name to work with.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

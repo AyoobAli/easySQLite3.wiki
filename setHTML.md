@@ -14,7 +14,7 @@ Changing the output new line to HTML format `<br>` instead of `\n`.
 
 This will work only for the output text by the class when the verbose level is `2` or above.
 
-Note: this doesn't effect [lastMessage()](lastMessage.md) function.
+Note: this doesn't effect [lastMessage()](lastMessage) function.
 
 ## Parameters
 
@@ -75,8 +75,8 @@ This will output:
 
 ### Related Functions
 
-- [setVerbose](setVerbose.md) - Set the verbose level of the class.
-- [getVerbose](getVerbose.md) - Get the current verbose level of the class.
-- [getMessage](getMessage.md) - Returns the last message that was set by the class.
+- [setVerbose](setVerbose) - Set the verbose level of the class.
+- [getVerbose](getVerbose) - Get the current verbose level of the class.
+- [getMessage](getMessage) - Returns the last message that was set by the class.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

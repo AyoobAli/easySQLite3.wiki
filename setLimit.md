@@ -61,10 +61,10 @@ var_dump( $db->showRecords() );
 
 ### Related Functions
 
-- [getLimit](getLimit.md) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
-- [clearLimit](clearLimit.md) - Clear the records limit that was set using `setLimit()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [getLimit](getLimit) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
+- [clearLimit](clearLimit) - Clear the records limit that was set using `setLimit()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

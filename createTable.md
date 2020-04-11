@@ -79,12 +79,12 @@ if ( $db->createTable( "New_Table", $columns_structure ) ) {
 
 ### Related Functions
 
-- [setTable](setTable.md) - Set the default Table name to work with.
-- [setColumns](setColumns.md) - Set columns structure to create a table.
-- [getColumns](getColumns.md) - Get columns structure that was created using `setColumns()` function.
-- [clearColumns](clearColumns.md) - Clears the temporary columns structure that was created using `setColumns()` function.
-- [createTable](createTable.md) - Creating a new table in a database.
-- [showTables](showTables.md) - List table names in a database.
-- [isTable](isTable.md) - Check if table exits in the database.
+- [setTable](setTable) - Set the default Table name to work with.
+- [setColumns](setColumns) - Set columns structure to create a table.
+- [getColumns](getColumns) - Get columns structure that was created using `setColumns()` function.
+- [clearColumns](clearColumns) - Clears the temporary columns structure that was created using `setColumns()` function.
+- [createTable](createTable) - Creating a new table in a database.
+- [showTables](showTables) - List table names in a database.
+- [isTable](isTable) - Check if table exits in the database.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

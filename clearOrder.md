@@ -56,10 +56,10 @@ string(0) ""
 
 ### Related Functions
 
-- [setOrder](setOrder.md) - Set the order for querying/updating/deleting records of the database.
-- [getOrder](getOrder.md) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [setOrder](setOrder) - Set the order for querying/updating/deleting records of the database.
+- [getOrder](getOrder) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

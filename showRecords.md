@@ -71,12 +71,12 @@ var_dump( $db->showRecords( "TableName", $temp_conditions, "", $temp_limit ) );
 
 ### Related Functions
 
-- [setTable](setTable.md) - Set the default Table name to work with.
-- [setConditions](setConditions.md) - Set conditions for querying/updating/deleting records of the database.
-- [getConditions](getConditions.md) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
-- [setOrder](setOrder.md) - Set the order for querying/updating/deleting records of the database.
-- [getOrder](getOrder.md) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
-- [setLimit](setLimit.md) - Set the records limit for querying/updating/deleting records of the database.
-- [getLimit](getLimit.md) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
+- [setTable](setTable) - Set the default Table name to work with.
+- [setConditions](setConditions) - Set conditions for querying/updating/deleting records of the database.
+- [getConditions](getConditions) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
+- [setOrder](setOrder) - Set the order for querying/updating/deleting records of the database.
+- [getOrder](getOrder) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
+- [setLimit](setLimit) - Set the records limit for querying/updating/deleting records of the database.
+- [getLimit](getLimit) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

@@ -65,7 +65,7 @@ string(0) ""
 
 ### Related Functions
 
-- [setColumns](setColumns.md) - Set columns structure to create a table.
-- [getColumns](getColumns.md) - Get columns structure that was created using `setColumns()` function.
+- [setColumns](setColumns) - Set columns structure to create a table.
+- [getColumns](getColumns) - Get columns structure that was created using `setColumns()` function.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

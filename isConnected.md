@@ -41,8 +41,8 @@ if ( $db->isConnected() ) {
 
 ### Related Functions
 
-- [easySQLite3](easySQLite3.md) - Opens an SQLite3 database, or create new database.
-- [connect](connect.md) - Connect to an existing database, or create new database.
-- [disconnect](disconnect.md) - Disconnect from a database and reset the class variables to the default.
+- [easySQLite3](easySQLite3) - Opens an SQLite3 database, or create new database.
+- [connect](connect) - Connect to an existing database, or create new database.
+- [disconnect](disconnect) - Disconnect from a database and reset the class variables to the default.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

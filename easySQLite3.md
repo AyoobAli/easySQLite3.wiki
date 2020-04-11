@@ -46,8 +46,8 @@ $db->connect("database.sqlite");
 
 ### Related Functions
 
-- [connect](connect.md) - Connect to an existing database, or create new database.
-- [isConnected](isConnected.md) - Check if a Database is connected.
-- [disconnect](disconnect.md) - Disconnect from a database and reset the class variables to the default.
+- [connect](connect) - Connect to an existing database, or create new database.
+- [isConnected](isConnected) - Check if a Database is connected.
+- [disconnect](disconnect) - Disconnect from a database and reset the class variables to the default.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

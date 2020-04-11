@@ -64,10 +64,10 @@ string(0) ""
 
 ### Related Functions
 
-- [setConditions](setConditions.md) - Set conditions for querying/updating/deleting records of the database.
-- [getConditions](getConditions.md) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [setConditions](setConditions) - Set conditions for querying/updating/deleting records of the database.
+- [getConditions](getConditions) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

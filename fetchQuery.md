@@ -59,8 +59,8 @@ if ( $results ) {
 
 ### Related Functions
 
-- [showTables](showTables.md) - List table names in a database.
-- [isTable](isTable.md) - Check if table exits in a database.
-- [isConnected](isConnected.md) - Check if a Database is connected.
+- [showTables](showTables) - List table names in a database.
+- [isTable](isTable) - Check if table exits in a database.
+- [isConnected](isConnected) - Check if a Database is connected.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

@@ -47,8 +47,8 @@ $db->setVerbose(2);
 
 ### Related Functions
 
-- [getVerbose](getVerbose.md) - Get the current verbose level of the class.
-- [setHTML](setHTML.md) - Change the output new line to `<br>` instead of `\n`.
-- [getMessage](getMessage.md) - Returns the last message that was set by the class.
+- [getVerbose](getVerbose) - Get the current verbose level of the class.
+- [setHTML](setHTML) - Change the output new line to `<br>` instead of `\n`.
+- [getMessage](getMessage) - Returns the last message that was set by the class.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

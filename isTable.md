@@ -46,7 +46,7 @@ if ( $db->isTable( "TableName" ) ) {
 
 ### Related Functions
 
-- [setTable](setTable.md) - Set the default Table name to work with.
-- [showTables](showTables.md) - List table names in a database.
+- [setTable](setTable) - Set the default Table name to work with.
+- [showTables](showTables) - List table names in a database.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

@@ -48,7 +48,7 @@ if ( is_array($table_names) ) {
 
 ### Related Functions
 
-- [isTable](isTable.md) - Check if table exits in the database.
-- [setTable](setTable.md) - Set the default Table name to work with.
+- [isTable](isTable) - Check if table exits in the database.
+- [setTable](setTable) - Set the default Table name to work with.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

@@ -44,10 +44,10 @@ As you can see in the above example, calling the function `clearLimit()` will no
 
 ### Related Functions
 
-- [setLimit](setLimit.md) - Set the records limit for querying/updating/deleting records of the database.
-- [clearLimit](clearLimit.md) - Clear the records limit that was set using `setLimit()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [setLimit](setLimit) - Set the records limit for querying/updating/deleting records of the database.
+- [clearLimit](clearLimit) - Clear the records limit that was set using `setLimit()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

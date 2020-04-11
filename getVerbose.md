@@ -49,8 +49,8 @@ Verbose Level is: 1
 
 ### Related Functions
 
-- [setVerbose](setVerbose.md) - Set the verbose level of the class.
-- [setHTML](setHTML.md) - Change the output new line to `<br>` instead of `\n`.
-- [getMessage](getMessage.md) - Returns the last message that was set by the class.
+- [setVerbose](setVerbose) - Set the verbose level of the class.
+- [setHTML](setHTML) - Change the output new line to `<br>` instead of `\n`.
+- [getMessage](getMessage) - Returns the last message that was set by the class.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

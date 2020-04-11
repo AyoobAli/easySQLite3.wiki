@@ -46,8 +46,8 @@ This will output:
 
 ### Related Functions
 
-- [setVerbose](setVerbose.md) - Set the verbose level of the class.
-- [getVerbose](getVerbose.md) - Get the current verbose level of the class.
-- [setHTML](setHTML.md) - Change the output new line to `<br>` instead of `\n`.
+- [setVerbose](setVerbose) - Set the verbose level of the class.
+- [getVerbose](getVerbose) - Get the current verbose level of the class.
+- [setHTML](setHTML) - Change the output new line to `<br>` instead of `\n`.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

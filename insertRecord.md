@@ -53,10 +53,10 @@ if ( $db->insertRecord() ) {
 
 ### Related Functions
 
-- [setData](setData.md) - Set data to insert into a table, or update a record in a table.
-- [getData](getData.md) - Get the temporary data that was created using `setData()` function.
-- [clearData](clearData.md) - Clears temporary data that was created using `setData()` function.
-- [isTable](isTable.md) - Check if table exits in a database.
-- [setTable](setTable.md) - Set the default Table name to work with.
+- [setData](setData) - Set data to insert into a table, or update a record in a table.
+- [getData](getData) - Get the temporary data that was created using `setData()` function.
+- [clearData](clearData) - Clears temporary data that was created using `setData()` function.
+- [isTable](isTable) - Check if table exits in a database.
+- [setTable](setTable) - Set the default Table name to work with.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

@@ -48,10 +48,10 @@ As you can see in the above example, calling the function `clearConditions()` wi
 
 ### Related Functions
 
-- [setConditions](setConditions.md) - Set conditions for querying/updating/deleting records of the database.
-- [clearConditions](clearConditions.md) - Clears the temporary conditions that was created using `setConditions()` function.
-- [showRecords](showRecords.md) - Show records of a database using prepared statement.
-- [updateRecords](updateRecords.md) - Update records of a database using prepared statement.
-- [deleteRecords](deleteRecords.md) - Delete records from a database using prepared statement.
+- [setConditions](setConditions) - Set conditions for querying/updating/deleting records of the database.
+- [clearConditions](clearConditions) - Clears the temporary conditions that was created using `setConditions()` function.
+- [showRecords](showRecords) - Show records of a database using prepared statement.
+- [updateRecords](updateRecords) - Update records of a database using prepared statement.
+- [deleteRecords](deleteRecords) - Delete records from a database using prepared statement.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)

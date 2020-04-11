@@ -86,14 +86,14 @@ if ( $db->updateRecords( "TableName", $temp_data, $temp_conditions, "", $temp_li
 
 ### Related Functions
 
-- [setData](setData.md) - Set data to insert into a table, or update a record in a table.
-- [getData](getData.md) - Get the temporary data that was created using `setData()` function.
-- [setTable](setTable.md) - Set the default Table name to work with.
-- [setConditions](setConditions.md) - Set conditions for querying/updating/deleting records of the database.
-- [getConditions](getConditions.md) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
-- [setOrder](setOrder.md) - Set the order for querying/updating/deleting records of the database.
-- [getOrder](getOrder.md) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
-- [setLimit](setLimit.md) - Set the records limit for querying/updating/deleting records of the database.
-- [getLimit](getLimit.md) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
+- [setData](setData) - Set data to insert into a table, or update a record in a table.
+- [getData](getData) - Get the temporary data that was created using `setData()` function.
+- [setTable](setTable) - Set the default Table name to work with.
+- [setConditions](setConditions) - Set conditions for querying/updating/deleting records of the database.
+- [getConditions](getConditions) - Get conditions for querying/updating/deleting records of the database that was set using `setConditions()` function.
+- [setOrder](setOrder) - Set the order for querying/updating/deleting records of the database.
+- [getOrder](getOrder) - Get the order for querying/updating/deleting records of the database that was set using `setOrder()` function.
+- [setLimit](setLimit) - Set the records limit for querying/updating/deleting records of the database.
+- [getLimit](getLimit) - Get the records limit for querying/updating/deleting records of the database that was set using `setLimit()` function.
 
-[Back to Functions list](Home.md)
+[Back to Functions list](Home)
